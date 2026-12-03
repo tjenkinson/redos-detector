@@ -5,6 +5,9 @@ module.exports = {
   rootDir: 'src',
   restoreMocks: true,
   setupFilesAfterEnv: ['<rootDir>/jest-setup.js'],
+  moduleNameMapper: {
+    '^package-json:version$': '<rootDir>/__mocks__/package-json-version.ts',
+  },
   transform: {
     '^.+\\.ts$': [
       'ts-jest',
